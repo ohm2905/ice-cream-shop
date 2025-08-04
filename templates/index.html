@@ -1,0 +1,166 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %} Home {% endblock title %}
+{% block body %}
+
+<div class="container mt-4 ">
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" style="border-radius: 10px; overflow: hidden;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="{% static 'image/pic1.jpg' %}" class="d-block w-100" style="height: 400px; object-fit: cover;" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Not only ice cream </h5>
+          <p>We sell Happiness</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="{% static 'image/pic2.jpg' %}" class="d-block w-100" style="height: 400px; object-fit: cover;" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Sprinkle Some Joy!</h5>
+          <p>Colorful donuts and creamy delights that bring smiles with every bite.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="{% static 'image/pic3.jpg' %}" class="d-block w-100" style="height: 400px; object-fit: cover;" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Scoops of Happiness!</h5>
+          <p>Handcrafted ice cream topped with joy – because one scoop is never enough.</p>
+        </div>
+      </div>
+    </div>
+    
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+<div class="container mt-4 mb-2">
+  <div class="p-4 bg-light border rounded text-center shadow-sm">
+    <h1 class="mb-0">Select from the Range of Ice Cream</h1>
+  </div>
+</div>
+
+
+
+<div class="album py-5 bg-body-tertiary">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="{% static 'img/a1.jpg' %}" class="card-img-top" alt="Vanilla Ice Cream"
+  style="height: 225px; width: 100%; object-fit: cover;">
+
+          <div class="card-body">
+            <p class="card-text">Triple the scoops, triple the joy! Our colorful, handcrafted ice creams are made to brighten your day – one spoon at a time.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+              </div>
+              <small class="text-body-secondary">9 mins</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="{% static 'img/b2.avif' %}" class="card-img-top" alt="Vanilla Ice Cream"
+  style="height: 225px; width: 100%; object-fit: cover;">
+
+          <div class="card-body">
+            <p class="card-text">Chocolate swirls, nutty crunch, and citrus zest – scoop up your moment of pure indulgence.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+              </div>
+              <small class="text-body-secondary">9 mins</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="{% static 'img/b3.jpg' %}" class="card-img-top" alt="Vanilla Ice Cream"
+  style="height: 225px; width: 100%; object-fit: cover;">
+
+          <div class="card-body">
+            <p class="card-text">Silky swirls of vanilla and chocolate served in crispy cones – a timeless treat for every mood.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+              </div>
+              <small class="text-body-secondary">9 mins</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="{% static 'img/b4.webp' %}" class="card-img-top" alt="Vanilla Ice Cream"
+  style="height: 225px; width: 100%; object-fit: cover;">
+
+          <div class="card-body">
+            <p class="card-text">Indulge in the royal taste of kulfi – slow-cooked, saffron-kissed, and loaded with nuts for that authentic, creamy delight.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+              </div>
+              <small class="text-body-secondary">9 mins</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="{% static 'img/b5.jpeg' %}" class="card-img-top" alt="Vanilla Ice Cream"
+  style="height: 225px; width: 100%; object-fit: cover;">
+
+          <div class="card-body">
+            <p class="card-text">Creamy ice cream wrapped in rich chocolate and topped with rainbow sprinkles – a classic treat with a playful twist!</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+              </div>
+              <small class="text-body-secondary">9 mins</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="{% static 'img/a6.jpg' %}" class="card-img-top" alt="Vanilla Ice Cream"
+  style="height: 225px; width: 100%; object-fit: cover;">
+
+          <div class="card-body">
+            <p class="card-text">When donuts meet ice cream – soft, sweet, and stuffed with creamy delight, topped with sprinkles and smiles!</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+              </div>
+              <small class="text-body-secondary">9 mins</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+{% endblock body %}

@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About{% endblock title %}
+
+{% block body %}
+<div class="container" style="padding: 40px; max-width: 900px;">
+  <h1>About Ohm's Ice Cream</h1>
+  <p>
+    Welcome to <strong>Ohm's Ice Cream</strong> – where every scoop is a celebration! 
+    We are passionate about crafting delicious, homemade ice creams using the finest 
+    ingredients and innovative flavors.
+  </p>
+
+  <h2>Our Story</h2>
+  <p>
+    Founded in 2025, our small kitchen turned into a beloved neighborhood spot for 
+    ice cream lovers. From classic vanilla to quirky kulfi-biscoff blends, we have 
+    something for everyone.
+  </p>
+
+  <h2>Why Choose Us?</h2>
+  <ul>
+    <li>100% natural ingredients</li>
+    <li>Vegan and sugar-free options</li>
+    <li>Locally sourced dairy</li>
+    <li>Always made fresh</li>
+  </ul>
+
+  <div style="margin-top: 30px;">
+    <img src="{% static 'image/shop.webp' %}" alt="Our Shop" style="width: 100%; border-radius: 10px; box-shadow: 0 0 10px #ccc;">
+  </div>
+</div>
+{% endblock body %}
